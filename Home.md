@@ -1,1 +1,14 @@
-Welcome to the Legacy-Minecraft wiki!
+**Welcome to the Legacy4J Wiki!**  
+
+* First of all, the main focus of this Wiki is for resource pack developers, as most of the functionality of this mod comes from the Legacy Console Edition
+
+
+# Basic Concepts
+
+The basic changes that this mod brings to Minecraft are mainly visual, so for this reason I will focus in the following topics on the changes made to the general functioning of the game, both client-side and server-side.
+
+* Skip the intro by pressing the RETURN key or the down button (right with the Invert Buttons option active) on a controller
+* Delete and rename saves/servers by pressing O or the up button (left if the Invert Buttons option is active) on a controller
+* Villagers now have locked trades, you can see the level at which it was/will be unlocked in the left recess panel, this means you can see future trades, remembering that it does not work on servers without the mod, along with auto trade, so you will have to take the item and manually place it in the trade slots with the fake items
+* The Crafting Interface can be disabled with the Classic Crafting option in the User Interface section, remembering that it doesn't work on servers without the mod anyway
+* The Legacy Creative screen can be deactivated using the option of the same name in the User interface section, remembering that you can access the tabs of other mods by changing the current page
