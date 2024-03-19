@@ -5,7 +5,7 @@ That's why on this page I'll explain it with the world_templates.json file that 
 
 Add more entries to the JSON following the example below, or you can create the "world_templates.json" file in other namespaces (directories in assets, such as "minecraft").
 
---> (*explanation) = Json Entry Note
+--> (*explanation) = JSON Entry Note
 
 {  
    "legacy.menu.play_tutorial" --> ([translatable](https://minecraft.fandom.com/wiki/Resource_pack#Language) component key used in button name): {  
