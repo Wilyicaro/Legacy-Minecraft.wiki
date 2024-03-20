@@ -16,7 +16,6 @@ As usual, I will use a JSON file as an example, in this case part of [legacy:cre
     {
       "legacy.container.tab.building_blocks": {
         "icon" :"legacy:icon/structures",
-        "nbt" : ""
         "listing" --> (its value is an array of item ids, which can contain an nbt as well as the icon if it is an object that has the id in the "item" key and the nbt in the "nbt" key, you can see this in the rest of the file) : [
         "minecraft:stone", "minecraft:deepslate", "minecraft:basalt", "minecraft:blackstone", "minecraft:grass_block", "minecraft:dirt_path", "minecraft:dirt", "minecraft:cobblestone", "minecraft:cobbled_deepslate", "minecraft:smooth_stone"
         ]
