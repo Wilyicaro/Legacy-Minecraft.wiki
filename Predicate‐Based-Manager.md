@@ -9,7 +9,7 @@ I will use an example of a part of a JSON file to explain this feature
     "nbt" --> (optional key, used only for items, which uses the nbt value, in the same format that the game uses in commands, comparing with the nbt of the specified item): "{\"instrument\": \"minecraft:call_goat_horn\"}"
 
 # Tip Overrides
-**Basically, as the name suggests, they are JSON files in the directory [namespace:tip_overrides](https://github.com/Wilyicaro/Legacy-Minecraft/tree/master/common/src/main/resources/assets/legacy/tip_overrides) with the name used only to identify, that, through this predicate, replace tips that are based on the id of the block, item or entity_type. JSON files are present in the namespace:control_tooltips/gui directory, and their names are also for identification purposes only.**  
+**Basically, as the name suggests, they are JSON files in the directory [namespace:tip_overrides](https://github.com/Wilyicaro/Legacy-Minecraft/tree/master/common/src/main/resources/assets/legacy/tip_overrides) with the name used only to identify, that, through this predicate, replace tips that are based on the id of the block, item or entity_type. These files must in the namespace:control_tooltips/gui directory, and their names are also for identification purposes only.**  
 
 For this one, I will use as an example part taken from the file [legacy:tip_overrides/colored_items.json](https://github.com/Wilyicaro/Legacy-Minecraft/blob/master/common/src/main/resources/assets/legacy/tip_overrides/colored_items.json)
 
@@ -28,7 +28,7 @@ For this one, I will use as an example part taken from the file [legacy:tip_over
 As you can see, the "tip" key is the [translatable](https://minecraft.fandom.com/wiki/Resource_pack#Language) component key that the tip displays, and each element of the array, if it's present, is a different tip override.
 
 # Control Tooltips
-**It's a WIP feature, similar to the **Tip Overrides**, that allows you to add control tooltips to the In-Game GUI based on this predicate used on the block or entity you are aiming at, and also on the item you are holding. It's done through JSON files located in the [namespace:control_tooltips/gui](https://github.com/Wilyicaro/Legacy-Minecraft/tree/master/common/src/main/resources/assets/legacy/control_tooltips/gui) directory, and their names are also just for identification.**
+**It's a WIP feature, similar to the **Tip Overrides**, and allows you to add control tooltips to the In-Game GUI based on this predicate used on the block or entity you are aiming at, and also on the item you are holding. It's done through JSON files located in the [namespace:control_tooltips/gui](https://github.com/Wilyicaro/Legacy-Minecraft/tree/master/common/src/main/resources/assets/legacy/control_tooltips/gui) directory, and their names are also just for identification.**
 
 As in previous themes, I will use a JSON file as an example, in this case [legacy:control_tooltips/gui/all.json](https://github.com/Wilyicaro/Legacy-Minecraft/blob/master/common/src/main/resources/assets/legacy/control_tooltips/gui/all.json)
 
