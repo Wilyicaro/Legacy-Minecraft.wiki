@@ -1,6 +1,6 @@
 **Welcome to the Legacy4J Wiki!**  
 
-* First of all, the main focus of this Wiki is for resource pack developers, as most of the functionality of this mod comes from the Legacy Console Edition
+First of all, the main focus of this Wiki is for resource pack developers, as most of the functionality of this mod comes from the Legacy Console Edition
 
 
 # Basic Concepts
