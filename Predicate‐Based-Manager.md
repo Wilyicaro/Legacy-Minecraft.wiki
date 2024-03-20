@@ -4,7 +4,7 @@ I will use an example of a part of a JSON file to explain this feature
 
 --> (*explanation) = JSON Entry Note
 
-    "items" --> (the name of the registry type in the plural, such as items, blocks, or entity_types, accept as value an array of ids, written normally, or the registry-related =tags, starting with "#", or starting with "!" to exclude specific ids): ["red_mushroom_block","brown_mushroom_block","mushroom_stem"],
+    "items" --> (the name of the registry type in the plural, such as items, blocks, or entity_types, accept as value an array of ids, written normally, or the registry-related tags, starting with "#", or starting with "!" to exclude specific ids): ["red_mushroom_block","brown_mushroom_block","mushroom_stem"],
     "item" --> (accepts the same as the plural key, useful for when you don't need multiple values) : "#logs",
     "nbt" --> (optional key, used only for items, which uses the nbt value, in the same format that the game uses in commands, comparing with the nbt of the specified item): "{\"instrument\": \"minecraft:call_goat_horn\"}"
 
