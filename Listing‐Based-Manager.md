@@ -30,7 +30,7 @@ Before we proceed, it's essential to understand the principle of the posterior l
 Basically, they're used to refer to recipes, either by an id of a specific recipe, like "black_stained_glass_pane_from_glass_pane", or by an item or block tag (needs to have the format "#namespace:block/path") that references all recipes that the result matches this tag, if it starts with "#".
 
 ## Crafting Tab Listing
-**Basically, this uses recipe valus listing when adding/modifying Crafting Interface tabs, which is its main function. It's defined by the JSON file named "crafting_tab_listing.json" in the assets directory of the desired namespace.**
+**Basically, this uses recipe values listing when adding/modifying Crafting Interface tabs, which is its main function. It's defined by the JSON file named "crafting_tab_listing.json" in the assets directory of the desired namespace.**
 
 The Crafting Tabs, unlike Creative's, have groups for each listing, which the name is only used to identify, and you can use the defined name to add recipe values to specific groups in the default file, without copying it all, through from other namespaces. If the group key name is empty, each recipe value will have its own group based on its id (with namespace), the same is valid if the groups array has recipe values instead of objects with the group and a recipe values array.
 
