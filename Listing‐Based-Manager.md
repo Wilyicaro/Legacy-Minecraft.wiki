@@ -55,4 +55,4 @@ As you can see, the key "displayName" is the [translatable](https://minecraft.fa
 
 It only presents groups in the "groups" key, which must be an object, unlike Crafting Tab Listing, which can be an array. Another difference is that as there are no tabs, recipes will not be repeated between groups to make the view more compact.  
 
-You can use the default file [legacy:stone_cutting_groups.json](https://github.com/Wilyicaro/Legacy-Minecraft/blob/master/common/src/main/resources/assets/legacy/stone_cutting_groups.json) as an example
+You can use the default file [legacy:stonecutting_groups.json](https://github.com/Wilyicaro/Legacy-Minecraft/blob/master/common/src/main/resources/assets/legacy/stonecutting_groups.json) as an example
