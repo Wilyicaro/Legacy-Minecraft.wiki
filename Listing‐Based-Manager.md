@@ -30,6 +30,14 @@ If the listing is in a tab, its icon can be either a GUI [sprite](https://minecr
 
 ```
 "iconType":"item",
+"icon": {
+   "item": "potion",
+   "components": {"minecraft:potion_contents":{"potion": "minecraft:night_vision"}}
+},
+```
+
+```
+"iconType":"item",
 "icon": "minecraft:potion"
 ```
 
