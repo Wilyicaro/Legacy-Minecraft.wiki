@@ -4,25 +4,58 @@
 # General Concept
 **The listings for this mod are generally made to facilitate the addition of resources to interfaces, which clearly do not affect the server-side directly, through resource packs, without the need to modify something as simple as that in code, allowing mods to make their own changes to the Legacy4J interface.**
 
-If the listing is in a tab, its icon will can be either a GUI [sprite](https://minecraft.wiki/w/Resource_pack) or an item id, being mandatory if you are wanting to add a tab. And if it's an item, it can have a nbt, formatted as in the game commands.
+If the listing is in a tab, its icon can be either a GUI [sprite](https://minecraft.wiki/w/Resource_pack) or an item, being mandatory if you want to add a tab. And if it's an item, it can have a nbt (or components in versions after 1.20.4), formatted as in the game commands.
 
---> (*explanation) = JSON Entry Note
+
+`--> (*explanation) = JSON Entry Note`
+
+
+
+- Sprite Icon Example
+
+```
+"iconType":"sprite", --> (it's not needed in this case, as this is the default value)
+"icon": "legacy:icon/transport",
+```
+
+- Item Icon Examples
+
+```
+"iconType":"item",
+"icon": {
+   "item": "white_banner",
+   "nbt": "{BlockEntityTag:{Patterns:[{Pattern:\"cr\",Color:15}]}}"
+},
+```
+
+```
+"iconType":"item",
+"icon": "minecraft:potion"
+```
+
+***
 
 ## Creative Tab Listing
 **Basically, this uses item listing when adding/modifying Legacy Creative Interface tabs, which is its main function. It's defined by the JSON file named "creative_tab_listing.json" in the assets directory of the desired namespace.**
 
 As usual, I will use a JSON file as an example, in this case part of [legacy:creative_tab_listing.json](https://github.com/Wilyicaro/Legacy-Minecraft/blob/master/common/src/main/resources/assets/legacy/creative_tab_listing.json) to make it easier to understand.
 
-    {
+- Example
+
+ ```   
+   {
       "legacy.container.tab.building_blocks": {
         "icon" :"legacy:icon/structures",
         "listing" --> (its value is an array of item ids, which can contain an nbt as well as the icon if it is an object that has the id in the "item" key and the nbt in the "nbt" key, you can see this in the rest of the file) : [
         "minecraft:stone", "minecraft:deepslate", "minecraft:basalt", "minecraft:blackstone", "minecraft:grass_block", "minecraft:dirt_path", "minecraft:dirt", "minecraft:cobblestone", "minecraft:cobbled_deepslate", "minecraft:smooth_stone"
         ]
       }
-    }
+   }
+```
 
 As you can see, the key of the object is the [translatable](https://minecraft.fandom.com/wiki/Resource_pack#Language) component key that the Creative Interface displays when this tab is selected
+
+***
 
 ## Recipe Value Concept
 Before we proceed, it's essential to understand the principle of the posterior listings, which are the recipe values.
@@ -36,6 +69,8 @@ The Crafting Tabs, unlike Creative's, have groups for each listing, which the na
 
 As usual, I will use a JSON file as an example, in this case part of [legacy:crafting_tab_listing.json](https://github.com/Wilyicaro/Legacy-Minecraft/blob/master/common/src/main/resources/assets/legacy/crafting_tab_listing.json) to make it easier to understand.
 
+- Example
+```
     {
         "transport" --> (the name of the tab, used only to identify) : {
         "icon": "legacy:icon/transport",
@@ -47,6 +82,7 @@ As usual, I will use a JSON file as an example, in this case part of [legacy:cra
           "chest_boat": ["oak_chest_boat","birch_chest_boat","spruce_chest_boat","jungle_chest_boat","acacia_chest_boat","dark_oak_chest_boat","mangrove_chest_boat","bamboo_chest_raft","cherry_chest_boat"]
         }
     }
+```
 
 As you can see, the key "displayName" is the [translatable](https://minecraft.fandom.com/wiki/Resource_pack#Language) component key that the Crafting Interface displays when this tab is selected
 
