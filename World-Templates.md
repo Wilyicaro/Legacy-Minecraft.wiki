@@ -5,6 +5,31 @@ That's why on this page I'll explain it with the world_templates.json file that 
 
 Add more entries to the JSON following the example below, or you can create the "world_templates.json" file in other namespaces (directories in assets, such as "minecraft").
 
+
+## >= 1.7.5 Format
+
+```
+[
+  {
+    "buttonMessage": {"translate": "legacy.menu.play_tutorial"},
+    "icon": "legacy:creation_list/tutorial",
+    "templateLocation": "legacy:tutorial/tutorial.mcsave",
+    "folderName": "Tutorial",
+    "directJoin": true
+    "isLocked": false
+  }
+]
+```
+### Description
+`buttonMessage` -> the [component](https://minecraft.wiki/w/Raw_JSON_text_format) used in the button message
+`icon` -> location of the button icon sprite, note that sprites are basically textures in the [namespace:textures/gui/sprites](https://minecraft.wiki/w/Resource_pack) directory)
+`templateLocation` -> name of the template world directory when created
+`directJoin` -> if true, ignores the Load Save screen and enters the world directly, as in the tutorial
+`isLocked` -> if true, locks the Resource Assort selector, and hides the save seed, and it makes no difference if `directJoin` is true
+
+
+## Old Format
+
 --> (*explanation) = JSON Entry Note
 
 {  
