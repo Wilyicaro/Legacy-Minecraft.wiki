@@ -79,7 +79,7 @@ As you can see, the `"name"` value is the text component that the Creative Inter
 ***
 
 ## Recipe Info Filter Concept
-Before we proceed, it's essential to understand the principle of the posterior listings, which are the recipe values.
+Before we proceed, it's essential to understand the principle of the posterior listings, which are the recipe info filters.
 
 Basically, they're used to select the recipes, either by an id of a specific recipe, like ´"black_stained_glass_pane_from_glass_pane"`, or by an item or block tag (if directly referencing to its type) that references all recipes that the result matches this tag, if it starts with "#".
 
@@ -119,9 +119,9 @@ Basically, they're used to select the recipes, either by an id of a specific rec
 ```
 
 ## Crafting Tab Listing
-**Basically, this uses recipe values listing when adding/modifying Crafting Interface tabs, which is its main function. It's defined by the JSON file named "crafting_tab_listing.json" in the assets directory of the desired namespace.**
+**Basically, this uses recipe info filters listing when adding/modifying Crafting Interface tabs, which is its main function. It's defined by the JSON file named "crafting_tab_listing.json" in the assets directory of the desired namespace.**
 
-The Crafting Tabs, unlike Creative's, have groups for each listing, which the name is only used to identify, and you can use the defined name to add recipe values to specific groups in the default file, without copying it all, through from other namespaces. If the group key name is empty, each recipe value will have its own group based on its id (with namespace), the same is valid if the groups array has recipe values instead of objects with the group and a recipe values array.
+The Crafting Tabs, unlike Creative's, have groups for each listing, which the name is only used as a identifier, and you can use the defined name to add recipe info filters to specific groups in the default file, without copying it all, through from other namespaces.
 
 As usual, I will use a JSON file as an example, in this case part of [legacy:crafting_tab_listing.json](https://github.com/Wilyicaro/Legacy-Minecraft/blob/master/common/src/main/resources/assets/legacy/crafting_tab_listing.json) to make it easier to understand.
 
@@ -145,10 +145,10 @@ As usual, I will use a JSON file as an example, in this case part of [legacy:cra
 As you can see, the key `"name"` value is the text component that the Crafting Interface displays when this tab is selected
 
 ## Loom Tab Listing
-**The only difference between this and the Crafting Tab Listing is that instead of recipe info values, this one uses banner pattern ids.**
+**The only difference between this and the Crafting Tab Listing is that instead of recipe info values, this one uses [banner pattern ids](https://minecraft.wiki/w/Banner_Pattern).**
 
 ## Stonecutting Groups
-**The most simplistic of all, it's defined by the JSON file namespace:stonecutting_groups.json and only presents groups of recipe values, which work as in the Crafting Tab Listing.**
+**The most simplistic of all, it's defined by the JSON file namespace:stonecutting_groups.json and only presents groups of recipe info filters, which work as in the Crafting Tab Listing.**
 
 It only presents groups as a array. Another difference is that as there are no tabs, recipes will not be repeated between groups to make the view more compact.  
 
