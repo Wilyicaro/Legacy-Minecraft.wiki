@@ -55,7 +55,7 @@ If the listing is in a tab, its icon can be either a GUI sprite or an item, bein
 ***
 
 ## Creative Tab Listing
-**Basically, this uses item listing when adding/modifying Legacy Creative Interface tabs, which is its main function. It's defined by the JSON file named "creative_tab_listing.json" in the assets directory of the desired namespace.**
+**Basically, this uses item listing when adding/modifying Legacy Creative Interface tabs, which is its main function. It's defined by the JSON file named `creative_tab_listing.json` in the assets directory of the desired namespace.**
 
 As usual, I will use a JSON file as an example, in this case part of [legacy:creative_tab_listing.json](https://github.com/Wilyicaro/Legacy-Minecraft/blob/master/common/src/main/resources/assets/legacy/creative_tab_listing.json) to make it easier to understand.
 
@@ -81,7 +81,7 @@ As you can see, the `"name"` value is the text component that the Creative Inter
 ## Recipe Info Filter Concept
 Before we proceed, it's essential to understand the principle of the posterior listings, which are the recipe info filters.
 
-Basically, they're used to select the recipes, either by an id of a specific recipe, like ´"black_stained_glass_pane_from_glass_pane"`, or by an item or block tag (if directly referencing to its type) that references all recipes that the result matches this tag, if it starts with "#".
+Basically, they're used to select the recipes, either by an id of a specific recipe, like `black_stained_glass_pane_from_glass_pane`, or by an item or block tag (if directly referencing to its type) that references all recipes that the result matches this tag, if it starts with "#".
 
 - Examples
 
