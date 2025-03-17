@@ -57,7 +57,7 @@ If the listing is in a tab, its icon can be either a GUI sprite or an item, bein
 ## Creative Tab Listing
 **Basically, this uses item listing when adding/modifying Legacy Creative Interface tabs, which is its main function. It's defined by the JSON file named `creative_tab_listing.json` in the assets directory of the desired namespace.**
 
-As usual, I will use a JSON file as an example, in this case part of [legacy:creative_tab_listing.json](https://github.com/Wilyicaro/Legacy-Minecraft/blob/master/common/src/main/resources/assets/legacy/creative_tab_listing.json) to make it easier to understand.
+As usual, I will use a JSON file as an example, in this case part of [legacy:creative_tab_listing.json](https://github.com/Wilyicaro/Legacy-Minecraft/blob/main/src/main/resources/assets/legacy/creative_tab_listing.json5) to make it easier to understand.
 
 - Example
 
@@ -123,7 +123,7 @@ Basically, they're used to select the recipes, either by an id of a specific rec
 
 The Crafting Tabs, unlike Creative's, have groups for each listing, which the name is only used as a identifier, and you can use the defined name to add recipe info filters to specific groups in the default file, without copying it all, through from other namespaces.
 
-As usual, I will use a JSON file as an example, in this case part of [legacy:crafting_tab_listing.json](https://github.com/Wilyicaro/Legacy-Minecraft/blob/master/common/src/main/resources/assets/legacy/crafting_tab_listing.json) to make it easier to understand.
+As usual, I will use a JSON file as an example, in this case part of [legacy:crafting_tab_listing.json](https://github.com/Wilyicaro/Legacy-Minecraft/blob/main/src/main/resources/assets/legacy/crafting_tab_listing.json5) to make it easier to understand.
 
 - Example
 ```
@@ -152,4 +152,4 @@ As you can see, the key `"name"` value is the text component that the Crafting I
 
 It only presents groups as a array. Another difference is that as there are no tabs, recipes will not be repeated between groups to make the view more compact.  
 
-You can use the default file [legacy:stonecutting_groups.json](https://github.com/Wilyicaro/Legacy-Minecraft/blob/master/common/src/main/resources/assets/legacy/stonecutting_groups.json) as an example
+You can use the default file [legacy:stonecutting_groups.json](https://github.com/Wilyicaro/Legacy-Minecraft/blob/main/src/main/resources/assets/legacy/stonecutting_groups.json) as an example
