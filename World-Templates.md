@@ -3,7 +3,7 @@ That's why on this page I'll explain it with the world_templates.json file that 
 
 ***
 
-Add more entries to the JSON following the example below, or you can create the "world_templates.json" file in other namespaces (directories in assets, such as "minecraft").
+They are defined by the `world_templates.json` file in any namespace (directories in assets, like `minecraft`), having an override effect if you use the same namespace used by another resource pack, like the built-in the mod, which uses `legacy`, and an addition effect otherwise.
 
 ## Example
 
