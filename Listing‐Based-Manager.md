@@ -81,7 +81,7 @@ As you can see, the `"name"` value is the text component that the Creative Inter
 ## Recipe Info Filter Concept
 Before we proceed, it's essential to understand the principle of the posterior listings, which are the recipe info filters.
 
-Basically, they're used to select the recipes, either by an id of a specific recipe, like `black_stained_glass_pane_from_glass_pane`, or by an item or block tag (if directly referencing to its type) that references all recipes that the result matches this tag, if it starts with "#".
+Basically, they're used to select the recipes, either by an id of a specific recipe, like `black_stained_glass_pane_from_glass_pane`, or by an item or block tag (if directly referencing to its type) that references all recipes that the result matches this tag, if it starts with `#`.
 
 - Examples
 
@@ -142,7 +142,7 @@ As usual, I will use a JSON file as an example, in this case part of [legacy:cra
 ```
 
 
-As you can see, the key `"name"` value is the text component that the Crafting Interface displays when this tab is selected
+As you can see, the key `name` value is the text component that the Crafting Interface displays when this tab is selected
 
 ## Loom Tab Listing
 **The only difference between this and the Crafting Tab Listing is that instead of recipe info values, this one uses [banner pattern ids](https://minecraft.wiki/w/Banner_Pattern).**
