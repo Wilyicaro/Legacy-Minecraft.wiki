@@ -17,18 +17,18 @@ If the listing is in a tab, its icon can be either a GUI sprite or an item, bein
 
 - Sprite Icon Examples
 
-```
+```json
 "legacy:icon/transport",
 ```
 
-```
+```json
 "type": "sprite", --> (it's not needed in this case, as this is the default value)
 "value": "legacy:icon/transport",
 ```
 
 - Item Icon Examples
 
-```
+```json
 "type": "item",
 "value": {
    "item": "white_banner",
@@ -36,7 +36,7 @@ If the listing is in a tab, its icon can be either a GUI sprite or an item, bein
 },
 ```
 
-```
+```json
 "type": "item",
 "value": {
    "item": "potion",
@@ -44,7 +44,7 @@ If the listing is in a tab, its icon can be either a GUI sprite or an item, bein
 },
 ```
 
-```
+```json
 "type": "item",
 "value": {
    "item": "potion",
@@ -61,10 +61,10 @@ As usual, I will use a JSON file as an example, in this case part of [legacy:cre
 
 - Example
 
- ```   
+ ```json
    {
       {
-        "id": "legacy:building_blocks" --> (a resource location used as a identifier)
+        "id": "legacy:building_blocks" --> (a resource location used as an identifier)
         "name": {"translate": "legacy.container.tab.building_blocks"}
         "icon": "legacy:icon/structures",
         "listing": [
@@ -85,35 +85,35 @@ Basically, they're used to select the recipes, either by an id of a specific rec
 
 - Examples
 
-```
+```json
 "legacy:enchanted_golden_apple",
 ```
 
-```
+```json
 "#minecraft:candles",
 ```
 
-```
+```json
 "type": "id", --> (it's not needed in this case, as this is the default value)
 "value": "legacy:enchanted_golden_apple",
 ```
 
-```
+```json
 "type": "item_tag", --> (also, it's not needed, as you can simply use a string starting with #)
 "value": "minecraft:candles"
 ```
 
-```
+```json
 "type": "block_tag",
 "value": "minecraft:mineable/pickaxe"
 ```
 
-```
+```json
 "type": "item_id",
 "value": "minecraft:suspicious_stew" --> (selects the first recipe found with this item as a result)
 ```
 
-```
+```json
 "type": "item_id",
 "value": {"id": "minecraft:suspicious_stew", "onlyFirstMatch: false} --> (selects all the recipes found with this item as a result)
 ```
@@ -121,12 +121,12 @@ Basically, they're used to select the recipes, either by an id of a specific rec
 ## Crafting Tab Listing
 **Basically, this uses recipe info filters listing when adding/modifying Crafting Interface tabs, which is its main function. It's defined by the JSON file named "crafting_tab_listing.json" in the assets directory of the desired namespace.**
 
-The Crafting Tabs, unlike Creative's, have groups for each listing, which the name is only used as a identifier, and you can use the defined name to add recipe info filters to specific groups in the default file, without copying it all, through from other namespaces.
+The Crafting Tabs, unlike Creative's, have groups for each listing, which the name is only used as an identifier, and you can use the defined name to add recipe info filters to specific groups in the default file, without copying it all, through from other namespaces.
 
 As usual, I will use a JSON file as an example, in this case part of [legacy:crafting_tab_listing.json](https://github.com/Wilyicaro/Legacy-Minecraft/blob/main/src/main/resources/assets/legacy/crafting_tab_listing.json5) to make it easier to understand.
 
 - Example
-```
+```json
     {
         "id": "transport", --> (a resource location, used as a identifier)
         "icon": "legacy:icon/transport",
@@ -150,6 +150,6 @@ As you can see, the key `name` value is the text component that the Crafting Int
 ## Stonecutting Groups
 **The most simplistic of all, it's defined by the JSON file namespace:stonecutting_groups.json and only presents groups of recipe info filters, which work as in the Crafting Tab Listing.**
 
-It only presents groups as a array. Another difference is that as there are no tabs, recipes will not be repeated between groups to make the view more compact.  
+It only presents groups as an array. Another difference is that as there are no tabs, recipes will not be repeated between groups to make the view more compact.  
 
 You can use the default file [legacy:stonecutting_groups.json](https://github.com/Wilyicaro/Legacy-Minecraft/blob/main/src/main/resources/assets/legacy/stonecutting_groups.json) as an example
