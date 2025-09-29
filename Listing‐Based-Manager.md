@@ -128,9 +128,9 @@ As usual, I will use a JSON file as an example, in this case part of [legacy:cra
 - Example
 ```json
     {
-        "id": "transport", --> (a resource location, used as a identifier)
+        "id": "transport", --> (a resource location, used as an identifier)
         "icon": "legacy:icon/transport",
-        "name": {"translate": legacy.container.tab.transport"},
+        "name": {"translate": "legacy.container.tab.transport"},
         "listing": [
             {"group": "rail", "recipes": ["rail","powered_rail","detector_rail","activator_rail"]},
             "minecart","chest_minecart","furnace_minecart","tnt_minecart","hopper_minecart",
