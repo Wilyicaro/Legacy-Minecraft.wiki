@@ -6,7 +6,7 @@ This is defined by the `legacy:intro.json` file, you can see its default content
 
 ## Example
 
-```
+```json
 {
    "brands": [
      "legacy:textures/gui/intro/mojang.png",
