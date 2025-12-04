@@ -39,7 +39,7 @@ In addition to LE's `Classic Crafting`, you can also toggle `Classic Stonecuttin
 A frontend for the vanilla recipe book that is automatically enabled when the mod isn't on server-side, but can be forcibly enabled with the `Force Mixed Crafting` option in the User Interface section
 
 ### Locked Villager Trades
-You can see the level at which a trade was or will be unlocked in the left recess panel, allowing you can see potential trades before leveling up
+You can see the level at which a trade was or will be unlocked in the left recess panel, allowing you to see potential trades before leveling up
 (server-side)
 
 ### Additional Tab Options
