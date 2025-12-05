@@ -47,3 +47,9 @@ In addition to the `Operator Items Tab`, you also have options for `Mod Crafting
 
 ### Creative Interface
 Can be disabled using the `Legacy Creative Screen` option in the User interface section. You can access the tabs of other mods by changing the current page using Left Shift + L+R Arrow keys (or right stick on controller)
+
+### Leaderboards Interface
+A frontend for the vanilla stats, showing the stats of the online players, or only yours if the mod isn't present on server-side. Can be disabled toggling the `Leaderboards Interface` option in the User Interface section
+
+## Advancements Interface
+Based on the Wii U and Switch Edition Achievements Interface, shows all the available advancements if the mod is present on server-side, or only the unlocked ones otherwise. Can be disabled toggling the `Legacy Advancements Interface` in the User Interface section
