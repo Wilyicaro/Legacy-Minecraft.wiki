@@ -51,5 +51,5 @@ Can be disabled using the `Legacy Creative Screen` option in the User interface 
 ### Leaderboards Interface
 A frontend for the vanilla stats, showing the stats of the online players, or only yours if the mod isn't present on server-side. Can be disabled toggling the `Leaderboards Interface` option in the User Interface section
 
-## Advancements Interface
+### Advancements Interface
 Based on the Wii U and Switch Edition Achievements Interface, shows all the available advancements if the mod is present on server-side, or only the unlocked ones otherwise. Can be disabled toggling the `Legacy Advancements Interface` in the User Interface section
